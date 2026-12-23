@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foxmon Studio</title>
+<meta name="description" content="Foxmon Studio 是獨立遊戲工作室，正在製作 Furry Go。Foxmon Studio is an indie game studio making Furry Go.">
+<link rel="icon" href="/assets/furry-go-icon.png">
+<style>
+:root { color-scheme: light; --ink: #2b241c; --soft: #6b5d4d; --paper: #f5f0e4; --card: #fffdf7; --line: #a8653a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.7 system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 56px 20px; }
+h1 { margin: 0; font-size: 2.1rem; line-height: 1.25; }
+h2 { margin: 0 0 4px; font-size: 1.45rem; }
+p { margin: 8px 0 0; }
+[lang=en] { color: var(--soft); }
+.game { display: flex; gap: 24px; align-items: flex-start; margin-top: 40px; padding: 24px; background: var(--card); border: 2px solid var(--line); border-radius: 8px; }
+.game img { width: 136px; height: 136px; flex: none; border-radius: 24px; }
+footer { margin-top: 48px; color: var(--soft); font-size: .9rem; }
+@media (max-width: 520px) { .game { flex-direction: column; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Foxmon Studio</h1>
+  <p>獨立遊戲工作室。</p>
+  <p lang="en">An indie game studio.</p>
+
+  <section class="game">
+    <img src="/assets/furry-go-icon.png" width="512" height="512" alt="Furry Go 遊戲圖示">
+    <div>
+      <h2>Furry Go</h2>
+      <p>帶著一團毛茸茸的動物旅伴踏上旅程的手機冒險遊戲。Android 版製作中。</p>
+      <p lang="en">A mobile adventure game: take a group of furry travel companions on the road. In development for Android.</p>
+    </div>
+  </section>
+
+  <footer>© 2026 Foxmon Studio</footer>
+</main>
+</body>
+</html>
