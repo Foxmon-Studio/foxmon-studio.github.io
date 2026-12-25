@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Furry Go</title>
+<meta name="description" content="擲骰子、帶著毛茸茸的動物旅伴踏上旅程的手機冒險遊戲。A mobile adventure game: roll the dice and travel with furry companions.">
+<link rel="icon" href="images/icon.png">
+<style>
+:root { color-scheme: light; --ink: #2b241c; --soft: #6b5d4d; --paper: #f5f0e4; --card: #fffdf7; --line: #a8653a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.7 system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 56px; }
+h1 { margin: 0; font-size: 2.1rem; line-height: 1.25; }
+h2 { margin: 40px 0 4px; font-size: 1.25rem; }
+p { margin: 8px 0 0; }
+[lang=en] { color: var(--soft); }
+a { color: #8a4a22; }
+.head { display: flex; gap: 24px; align-items: center; margin-top: 24px; }
+.head img { width: 120px; height: 120px; flex: none; border-radius: 24px; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; }
+.shots figure { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; border: 2px solid var(--line); border-radius: 8px; }
+.shots figcaption { margin-top: 6px; font-size: .9rem; line-height: 1.5; }
+.shots span { display: block; }
+footer { margin-top: 48px; color: var(--soft); font-size: .9rem; }
+@media (max-width: 520px) { .head { flex-direction: column; align-items: flex-start; } .shots { gap: 8px; } .shots figcaption { font-size: .8rem; } }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="/">Foxmon Studio</a></nav>
+  <div class="head">
+    <img src="images/icon.png" width="512" height="512" alt="Furry Go 遊戲圖示">
+    <div>
+      <h1>Furry Go</h1>
+      <p>帶著一團毛茸茸的動物旅伴，擲骰子踏上旅程的手機冒險遊戲。Android 版製作中。</p>
+      <p lang="en">A mobile adventure game: roll the dice and hit the road with furry travel companions. In development for Android.</p>
+    </div>
+  </div>
+
+  <div class="shots">
+    <figure><img src="images/board.jpg" width="450" height="1000" alt="鱷魚旅伴在海灘上擲骰子前進"><figcaption>擲骰子前進<span lang="en">Roll to travel</span></figcaption></figure>
+    <figure><img src="images/battle.jpg" width="450" height="1000" alt="三位旅伴和信天翁戰鬥"><figcaption>組隊戰鬥<span lang="en">Fight as a team</span></figcaption></figure>
+    <figure><img src="images/boss.jpg" width="450" height="1000" alt="頭目戰的決勝時刻"><figcaption>抓準時機放絕招<span lang="en">Time your big moves</span></figcaption></figure>
+  </div>
+
+  <h2>登入 Google Play 遊戲</h2>
+  <p>登入是選用的，不登入也能玩。登入後，遊戲會用你的 Google Play 遊戲個人資料：</p>
+  <ul>
+    <li>把進度備份到你的 Google 帳號，換手機時可以接著玩</li>
+    <li>把通關章節數和總通關次數送上排行榜</li>
+    <li>記錄你解鎖的成就</li>
+  </ul>
+  <p>詳細說明請看<a href="/furry-go/privacy/">隱私權政策</a>。</p>
+
+  <div lang="en">
+  <h2>Signing in with Google Play Games</h2>
+  <p>Signing in is optional. When you sign in, the game uses your Google Play Games profile to:</p>
+  <ul>
+    <li>Back up your progress to your Google Account, so you can continue on another phone</li>
+    <li>Send your chapters cleared and total wins to the leaderboards</li>
+    <li>Record the achievements you unlock</li>
+  </ul>
+  <p>See the <a href="/furry-go/privacy/#en">privacy policy</a> for details.</p>
+  </div>
+
+  <footer>聯絡我們 Contact: <a href="mailto:foxmon.studio@gmail.com">foxmon.studio@gmail.com</a><br>© 2026 Foxmon Studio</footer>
+</main>
+</body>
+</html>
