@@ -1,7 +1,7 @@
 {
   "_schema": "古古快報的內容；規則與每一欄的意思在 design/gdd/gugu-news.md。rev：出新的一期或要再通知玩家時加 1，只改錯字不用加。road：各版本的更新，新的放前面。next：下一站（開發中的內容），只放使用者確認可以公開的；空的時候畫面寫古古還在打聽。",
   "format": 1,
-  "rev": 2,
+  "rev": 3,
   "road": [
     {
       "version": "0.2.0",
@@ -222,5 +222,70 @@
       ]
     }
   ],
-  "next": []
+  "next": [
+    {
+      "kind": "doing",
+      "icon": "bath",
+      "title": {
+        "zh_TW": "溫泉插圖",
+        "zh_CN": "温泉插图",
+        "en": "Hot Spring illustrations",
+        "ja": "温泉のイラスト",
+        "ko": "온천 일러스트",
+        "de": "Bilder aus der Therme",
+        "fr": "Illustrations des bains",
+        "es": "Ilustraciones de las termas",
+        "it": "Illustrazioni delle terme",
+        "pt_BR": "Ilustrações das termas",
+        "ru": "Иллюстрации с источника",
+        "id": "Ilustrasi pemandian"
+      },
+      "body": {
+        "zh_TW": "旅伴一起泡湯的專屬插圖，正在一張一張畫。",
+        "zh_CN": "旅伴一起泡汤的专属插图，正在一张一张画。",
+        "en": "Special art of companions soaking together. We're drawing it piece by piece.",
+        "ja": "仲間がいっしょに湯につかる特別なイラスト。一枚ずつ描いてるよ。",
+        "ko": "동료들이 함께 온천을 즐기는 특별 일러스트를 한 장씩 그리고 있어요.",
+        "de": "Besondere Bilder von Gefährten beim gemeinsamen Baden. Wir zeichnen eins nach dem anderen.",
+        "fr": "Des images spéciales de compagnons au bain ensemble. On les dessine une par une.",
+        "es": "Imágenes especiales de compañeros bañándose juntos. Las dibujamos una a una.",
+        "it": "Immagini speciali dei compagni alle terme insieme. Le disegniamo una alla volta.",
+        "pt_BR": "Imagens especiais de companheiros no banho termal juntos. Estamos desenhando uma a uma.",
+        "ru": "Особые рисунки, где спутники вместе отдыхают в источнике. Рисуем их один за другим.",
+        "id": "Gambar spesial para rekan berendam bersama. Kami menggambarnya satu per satu."
+      }
+    },
+    {
+      "kind": "planned",
+      "icon": "tent",
+      "title": {
+        "zh_TW": "更多旅伴",
+        "zh_CN": "更多旅伴",
+        "en": "More companions",
+        "ja": "もっと仲間が増える",
+        "ko": "더 많은 동료",
+        "de": "Mehr Gefährten",
+        "fr": "Plus de compagnons",
+        "es": "Más compañeros",
+        "it": "Altri compagni",
+        "pt_BR": "Mais companheiros",
+        "ru": "Новые спутники",
+        "id": "Lebih banyak rekan"
+      },
+      "body": {
+        "zh_TW": "會有新的旅伴加入旅程。是誰呢？先保密！",
+        "zh_CN": "会有新的旅伴加入旅程。是谁呢？先保密！",
+        "en": "New companions will join the trip. Who? That's still a secret!",
+        "ja": "新しい仲間が旅に加わるよ。だれかな？まだひみつ！",
+        "ko": "새로운 동료가 여행에 함께해요. 누구일까요? 아직 비밀!",
+        "de": "Neue Gefährten kommen mit auf die Reise. Wer? Noch geheim!",
+        "fr": "De nouveaux compagnons rejoindront le voyage. Qui ? C'est encore un secret !",
+        "es": "Nuevos compañeros se unirán al viaje. ¿Quiénes? ¡Aún es secreto!",
+        "it": "Nuovi compagni si uniranno al viaggio. Chi? È ancora un segreto!",
+        "pt_BR": "Novos companheiros vão entrar na viagem. Quem? Ainda é segredo!",
+        "ru": "К путешествию присоединятся новые спутники. Кто? Пока секрет!",
+        "id": "Rekan baru akan ikut perjalanan. Siapa? Masih rahasia!"
+      }
+    }
+  ]
 }
