@@ -1,0 +1,226 @@
+{
+  "_schema": "古古快報的內容；規則與每一欄的意思在 design/gdd/gugu-news.md。rev：出新的一期或要再通知玩家時加 1，只改錯字不用加。road：各版本的更新，新的放前面。next：下一站（開發中的內容），只放使用者確認可以公開的；空的時候畫面寫古古還在打聽。",
+  "format": 1,
+  "rev": 2,
+  "road": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-26",
+      "notes": [
+        {
+          "kind": "headline",
+          "scene": 1,
+          "companions": [
+            "aoka",
+            "leinuo",
+            "mahe"
+          ],
+          "title": {
+            "zh_TW": "三位新旅伴到站！",
+            "zh_CN": "三位新旅伴到站！",
+            "en": "Three new companions!",
+            "ja": "新しい仲間が3人！",
+            "ko": "새 동료 셋이 도착!",
+            "de": "Drei neue Gefährten!",
+            "fr": "Trois nouveaux compagnons !",
+            "es": "¡Tres compañeros nuevos!",
+            "it": "Tre nuovi compagni!",
+            "pt_BR": "Três novos companheiros!",
+            "ru": "Три новых спутника!",
+            "id": "Tiga teman baru!"
+          },
+          "body": {
+            "zh_TW": "奧卡和馬赫用拍立得遇見，雷諾在第 25 章等你。",
+            "zh_CN": "奥卡和马赫用拍立得遇见，雷诺在第 25 章等你。",
+            "en": "Find Orca and Mach with the Instant Cam. Leino is waiting in Chapter 25.",
+            "ja": "オルカとマッハにはチェキで会えるよ。レイノは第25章で待ってる。",
+            "ko": "오르카와 마하는 즉석카메라로 만날 수 있어요. 레이노는 25장에서 기다려요.",
+            "de": "Orca und Mahe triffst du mit der Sofortbildkamera. Leino wartet in Kapitel 25.",
+            "fr": "Rencontre Orca et Mach avec l'appareil photo. Leino t'attend au chapitre 25.",
+            "es": "Encuentra a Orca y Mach con la cámara instantánea. Leino te espera en el capítulo 25.",
+            "it": "Trovi Orca e Mach con la macchina istantanea. Leino ti aspetta nel capitolo 25.",
+            "pt_BR": "Encontre Orca e Mach com a câmera instantânea. Leino espera por você no capítulo 25.",
+            "ru": "Орку и Махэ можно встретить с полароидом. Лейно ждёт в главе 25.",
+            "id": "Temui Orca dan Mach lewat kamera. Leino menunggumu di Bab 25."
+          }
+        },
+        {
+          "kind": "new",
+          "items": [
+            {
+              "icon": "star",
+              "text": {
+                "zh_TW": "旅伴可以升星了，用碎片讓他們更強",
+                "zh_CN": "旅伴可以升星了，用碎片让他们更强",
+                "en": "Use shards to give companions more stars and make them stronger",
+                "ja": "かけらで仲間を★アップして、もっと強くできる",
+                "ko": "조각으로 동료의 별을 올려 더 강하게",
+                "de": "Mit Splittern steigen Gefährten im Stern auf und werden stärker",
+                "fr": "Utilise des éclats pour donner des étoiles à tes compagnons et les renforcer",
+                "es": "Usa trozos para subir las estrellas de tus compañeros y hacerlos más fuertes",
+                "it": "Usa i pezzi per aumentare le stelle dei compagni e renderli più forti",
+                "pt_BR": "Use pedaços para subir as estrelas dos companheiros e deixá-los mais fortes",
+                "ru": "Осколки повышают звёзды спутников и делают их сильнее",
+                "id": "Pakai kepingan untuk naikkan bintang teman dan buat mereka lebih kuat"
+              }
+            },
+            {
+              "icon": "sound_on",
+              "text": {
+                "zh_TW": "30 章都有自己的旅途音樂",
+                "zh_CN": "30 章都有自己的旅途音乐",
+                "en": "All 30 chapters have their own travel music",
+                "ja": "全30章にそれぞれの旅の音楽がついた",
+                "ko": "30개 장마다 어울리는 여행 음악",
+                "de": "Alle 30 Kapitel haben ihre eigene Reisemusik",
+                "fr": "Les 30 chapitres ont chacun leur musique de voyage",
+                "es": "Los 30 capítulos tienen su propia música de viaje",
+                "it": "Tutti i 30 capitoli hanno la loro musica di viaggio",
+                "pt_BR": "Todos os 30 capítulos têm sua própria música de viagem",
+                "ru": "У каждой из 30 глав своя дорожная музыка",
+                "id": "Semua 30 bab punya musik perjalanan sendiri"
+              }
+            },
+            {
+              "icon": "passport",
+              "text": {
+                "zh_TW": "登入 Google Play，換手機也能接著玩",
+                "zh_CN": "登录 Google Play，换手机也能接着玩",
+                "en": "Sign in to Google Play and keep playing on a new phone",
+                "ja": "Google Play にログインすれば、機種変更しても続きから遊べる",
+                "ko": "Google Play에 로그인하면 새 휴대폰에서도 이어서 플레이",
+                "de": "Mit Google Play anmelden und auf einem neuen Handy weiterspielen",
+                "fr": "Connecte-toi à Google Play pour continuer sur un nouveau téléphone",
+                "es": "Inicia sesión en Google Play y sigue jugando en otro móvil",
+                "it": "Accedi a Google Play e continua su un nuovo telefono",
+                "pt_BR": "Entre no Google Play e continue jogando em outro celular",
+                "ru": "Войдите в Google Play и продолжайте игру на новом телефоне",
+                "id": "Masuk ke Google Play dan lanjutkan di ponsel baru"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "change",
+          "items": [
+            {
+              "icon": "fuel",
+              "text": {
+                "zh_TW": "汽油加滿的時間改為 12 小時",
+                "zh_CN": "汽油加满的时间改为 12 小时",
+                "en": "A full tank of fuel now takes 12 hours",
+                "ja": "ガソリンが満タンになるまで12時間に変更",
+                "ko": "연료가 가득 차는 시간이 12시간으로 변경",
+                "de": "Der Tank braucht jetzt 12 Stunden, bis er voll ist",
+                "fr": "Le plein d'essence prend maintenant 12 heures",
+                "es": "El depósito tarda ahora 12 horas en llenarse",
+                "it": "Ora il pieno di benzina richiede 12 ore",
+                "pt_BR": "O tanque agora leva 12 horas para encher",
+                "ru": "Полный бак теперь набирается за 12 часов",
+                "id": "Bensin kini penuh dalam 12 jam"
+              }
+            },
+            {
+              "icon": "flag",
+              "text": {
+                "zh_TW": "提早收團不再退還汽油",
+                "zh_CN": "提前收团不再退还汽油",
+                "en": "Ending a trip early no longer refunds fuel",
+                "ja": "旅を途中で終えてもガソリンは戻らない",
+                "ko": "여행을 일찍 마쳐도 연료를 돌려받지 않아요",
+                "de": "Wer eine Reise früh beendet, bekommt kein Benzin zurück",
+                "fr": "Finir un voyage plus tôt ne rend plus d'essence",
+                "es": "Terminar un viaje antes ya no devuelve gasolina",
+                "it": "Chiudere prima un viaggio non restituisce più benzina",
+                "pt_BR": "Encerrar a viagem antes não devolve mais gasolina",
+                "ru": "Если закончить поездку раньше, бензин не вернётся",
+                "id": "Mengakhiri perjalanan lebih awal tidak lagi mengembalikan bensin"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "notes": [
+        {
+          "kind": "headline",
+          "scene": 1,
+          "companions": [
+            "egoge"
+          ],
+          "title": {
+            "zh_TW": "第一次出發！",
+            "zh_CN": "第一次出发！",
+            "en": "Our first trip!",
+            "ja": "はじめての出発！",
+            "ko": "첫 출발!",
+            "de": "Unsere erste Reise!",
+            "fr": "Notre premier voyage !",
+            "es": "¡Nuestro primer viaje!",
+            "it": "Il nostro primo viaggio!",
+            "pt_BR": "Nossa primeira viagem!",
+            "ru": "Наша первая поездка!",
+            "id": "Perjalanan pertama!"
+          },
+          "body": {
+            "zh_TW": "跟鱷哥一起上路，30 章的旅程等著你！",
+            "zh_CN": "跟鳄哥一起上路，30 章的旅程等着你！",
+            "en": "Hit the road with Big Croc. 30 chapters await!",
+            "ja": "ワニキと一緒に出発！30章の旅が待ってるよ！",
+            "ko": "악어형과 함께 떠나요. 30개 장의 여행이 기다려요!",
+            "de": "Mach dich mit Kroko auf den Weg. 30 Kapitel warten!",
+            "fr": "Prends la route avec Croco. 30 chapitres t'attendent !",
+            "es": "Sal a la carretera con Croco. ¡Te esperan 30 capítulos!",
+            "it": "Mettiti in viaggio con Zio Croc. Ti aspettano 30 capitoli!",
+            "pt_BR": "Pegue a estrada com Crocão. 30 capítulos esperam por você!",
+            "ru": "В путь вместе с Кроко! Впереди 30 глав!",
+            "id": "Berangkat bersama Om Croc. 30 bab menantimu!"
+          }
+        },
+        {
+          "kind": "new",
+          "items": [
+            {
+              "icon": "bath",
+              "text": {
+                "zh_TW": "溫泉浴場：讓旅伴一起泡湯、培養感情",
+                "zh_CN": "温泉浴场：让旅伴一起泡汤、培养感情",
+                "en": "Hot Spring Bath: let companions soak together and grow closer",
+                "ja": "温泉浴場：仲間同士で湯につかって仲良くなろう",
+                "ko": "온천 목욕탕: 동료끼리 함께 온천을 즐기며 친해져요",
+                "de": "Thermalbad: Gefährten baden zusammen und kommen sich näher",
+                "fr": "Bains thermaux : les compagnons s'y baignent et se rapprochent",
+                "es": "Baños termales: tus compañeros se bañan juntos y se hacen más amigos",
+                "it": "Bagno termale: i compagni si rilassano insieme e si avvicinano",
+                "pt_BR": "Banho termal: os companheiros relaxam juntos e ficam mais próximos",
+                "ru": "Горячий источник: спутники отдыхают вместе и сближаются",
+                "id": "Pemandian Air Panas: teman berendam bersama dan makin akrab"
+              }
+            },
+            {
+              "icon": "piggy",
+              "text": {
+                "zh_TW": "敲爆存錢筒：每天來敲一次金幣",
+                "zh_CN": "敲爆存钱罐：每天来敲一次金币",
+                "en": "Piggy Smash: knock out some coins once a day",
+                "ja": "貯金箱をぶっ壊せ：1日1回、コインを叩き出そう",
+                "ko": "저금통 깨기: 하루 한 번 금화를 털어요",
+                "de": "Sparschwein knacken: einmal am Tag Münzen herausklopfen",
+                "fr": "Casse la tirelire : des pièces à gagner une fois par jour",
+                "es": "Rompe la hucha: saca monedas una vez al día",
+                "it": "Rompi il salvadanaio: monete da vincere una volta al giorno",
+                "pt_BR": "Quebre o cofrinho: ganhe moedas uma vez por dia",
+                "ru": "Разбей копилку: выбивайте монеты раз в день",
+                "id": "Pecahkan celengan: dapatkan koin sekali sehari"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next": []
+}
